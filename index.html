@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>登录</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="title">
+      <header class="header">
+        <h1 id="title">登录</h1>
+        <p class="sub">欢迎回来，请输入账号信息</p>
+      </header>
+
+      <form id="loginForm" class="form" autocomplete="on">
+        <label class="field">
+          <span class="label">邮箱</span>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+          <span class="hint" id="emailHint">请输入有效邮箱地址</span>
+        </label>
+
+        <label class="field">
+          <span class="label">密码</span>
+          <div class="passwordWrap">
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="至少 8 位"
+              minlength="8"
+              autocomplete="current-password"
+              required
+            />
+            <button id="togglePwd" class="toggle" type="button" aria-label="显示密码">显示</button>
+          </div>
+          <span class="hint">建议使用至少 8 位字符</span>
+        </label>
+
+        <div class="row">
+          <label class="remember">
+            <input id="remember" name="remember" type="checkbox" />
+            <span>记住我</span>
+          </label>
+          <a class="link" href="#" aria-label="忘记密码">忘记密码？</a>
+        </div>
+
+        <button id="submitBtn" class="primary" type="submit">登录</button>
+        <p class="meta">
+          还没有账号？ <a class="link" href="#">注册</a>
+        </p>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </form>
+
+      <footer class="footer">
+        <small>Demo login page · Frontend only</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
